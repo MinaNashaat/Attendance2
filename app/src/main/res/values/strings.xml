@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">حضور خدمتي</string>
+
+    <string name="banner">ca-app-pub-5289626335083333/6440333576</string>
+<!--    <string name="banner">ca-app-pub-3940256099942544/6300978111</string>-->
+    <string name="interstitial">ca-app-pub-5289626335083333/4880705860</string>
+</resources>
